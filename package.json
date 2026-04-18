@@ -1,0 +1,13 @@
+{
+  "name": "react-sample-root",
+  "private": true,
+  "workspaces": [
+    "front-end",
+    "back-end"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w front-end",
+    "dev:frontend": "npm run dev -w front-end",
+    "dev:backend": "npm run dev -w back-end"
+  }
+}
